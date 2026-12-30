@@ -35,7 +35,9 @@
 	{
         "name": "Moddifier",
         "uniques": [
-            "[+2] Movement"
+            "[+2] Movement",
+			"Ignores terrain cost",
+			"Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": [
             "Sword",
