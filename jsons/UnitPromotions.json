@@ -32,6 +32,28 @@
         "row": 0,
         "column": 0
     },
+	{
+        "name": "Moddifier",
+        "uniques": [
+            "[+2] Movement"
+        ],
+        "unitTypes": [
+            "Sword",
+            "Gunpowder",
+            "Mounted",
+            "Ranged Mounted",
+            "Scout",
+            "Siege",
+            "Archery",
+            "Ranged Gunpowder",
+            "Armored",
+            "Melee Water",
+            "Ranged Water",
+            "Submarine"
+        ],
+        "column": 0,
+        "row": 1
+    },
     {
         "name": "Barbarian Strength",
         "uniques": [
