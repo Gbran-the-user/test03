@@ -238,6 +238,36 @@
 		"aisExchangeTechs": true,
 		"turnBarbariansCanEnterPlayerTiles": 0,
 		"clearBarbarianCampReward": 25
+	},
+	{
+		"name": "QUICK",
+		"baseHappiness": 25,
+		"extraHappinessPerLuxury": 2,
+		"researchCostModifier": 1.0,
+		"unitCostModifier": 0.1,
+		"unitSupplyBase": 20,
+		"unitSupplyPerCity": 5,
+		"buildingCostModifier": 0.1,
+		"policyCostModifier": 0.25,
+		"unhappinessModifier": 0.1,
+		"barbarianBonus": 1.0,
+		"barbarianSpawnDelay": 10,
+		"playerBonusStartingUnits": [],
+        "aiDifficultyLevel": "Chieftain",
+		"aiCityGrowthModifier": 0.25,
+		"aiUnitCostModifier": 2.75,
+		"aiBuildingCostModifier": 2.6,
+		"aiWonderCostModifier": 3.6,
+		"aiBuildingMaintenanceModifier": 3,
+		"aiUnitMaintenanceModifier": 2,
+		"aiUnitSupplyModifier": 0,
+		"aiFreeTechs": [],
+		"aiMajorCivBonusStartingUnits": [],
+		"aiCityStateBonusStartingUnits": [],
+		"aiUnhappinessModifier": 2,
+		"aisExchangeTechs": false,
+		"turnBarbariansCanEnterPlayerTiles": 10000,
+		"clearBarbarianCampReward": 50
 	}
 
 ]
