@@ -2,12 +2,10 @@
     {
         "name": "Civilian",
         "movementType": "Land",
-        
     },
     {
         "name": "Sword",
         "movementType": "Land",
-
     },
     {
         "name": "Gunpowder",
