@@ -53,8 +53,8 @@
             "Ranged Water",
             "Submarine"
         ],
-        "column": 0,
-        "row": 1
+        "column": 30,
+        "row": 30
     },
     {
         "name": "Barbarian Strength",
