@@ -1,0 +1,2476 @@
+[
+    {
+        "name": "Worker",
+        "unitType": "Civilian",
+        "movement": 2,
+        "uniques": [
+            "Can build [All] improvements on tiles",
+            "Can build [Land] improvements on tiles",
+            "Automation is a primary action"
+        ],
+        "cost": 48
+    },
+    {
+        "name": "Settler",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 35,
+        "uniques": [
+            "Founds a new city <by consuming this unit>",
+            "All tiles cost 1 movement <if [Palace] is not constructed>",
+            "[2] Movement <if [Palace] is not constructed>",
+            "Excess Food converted to Production when under construction",
+            "Requires at least [2] population",
+            "Cost increases by [20] when built",
+			"Uncapturable <for [Crusader States] Civilizations> <hidden from users>"
+        ],
+        "hurryCostModifier": 15
+    },
+    {
+        "name": "Pioneer",
+        "unitType": "Scout",
+        "uniqueTo": "America",
+        "replaces": "Settler",
+        "movement": 2,
+        "cost": 40,
+		"strength": 3,
+        "uniques": ["Comment [Gains Strength per era, ending at the Modern era]",
+            "Founds a new city <by consuming this unit>",
+            "All tiles cost 1 movement <if [Palace] is not constructed>",
+            "[2] Movement <if [Palace] is not constructed>",
+            "Excess Food converted to Production when under construction",
+            "Requires at least [2] population",
+            "Cost increases by [22] when built",
+			"[+100]% Strength <starting from the [Classical era]> <hidden from users>",
+			"[+50]% Strength <starting from the [Medieval era]> <hidden from users>",
+			"[+50]% Strength <starting from the [Renaissance era]> <hidden from users>",
+			"[+30]% Strength <starting from the [Industrial era]> <hidden from users>",
+			"[+30]% Strength <starting from the [Modern era]> <hidden from users>"
+        ],
+        "hurryCostModifier": 15
+    },
+    {
+        "name": "Scout",
+        "unitType": "Scout",
+        "movement": 2,
+        "strength": 5,
+        "cost": 25,
+        "obsoleteTech": "Scientific Theory",
+        "uniques": [
+            "May upgrade to [Archer] through ruins-like effects",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Ignore terrain cost"
+        ],
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Chihou",
+        "unitType": "Ranged Mounted",
+        "uniqueTo": "Liao",
+        "replaces": "Scout",
+        "movement": 3,
+        "strength": 6,
+        "rangedStrength": 7,
+		"requiredResource": "Horses",
+        "cost": 32,
+        "obsoleteTech": "Civil Service",
+        "uniques": ["May upgrade to [Archer] through ruins-like effects",
+			"No defensive terrain bonus",
+			"[-25]% Strength <vs cities> <when attacking>"],
+        "promotions": ["Ignore terrain cost",
+			"Chihou ability"],
+		"upgradesTo": "Chariot Archer",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Warrior",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 8,
+        "cost": 40,
+        "obsoleteTech": "Metal Casting",
+        "upgradesTo": "Swordsman",
+        "uniques": [
+            "May upgrade to [Spearman] through ruins-like effects"
+        ],
+        "attackSound": "nonmetalhit",
+        "civilopediaText": [
+            {
+                "text": "This is your basic, club-swinging fighter."
+            }
+        ]
+    },
+    {
+        "name": "Maori Warrior",
+        "unitType": "Sword",
+        "uniqueTo": "Polynesia",
+        "replaces": "Warrior",
+        "movement": 2,
+        "strength": 8,
+        "cost": 40,
+        "obsoleteTech": "Metal Casting",
+        "promotions": [
+            "Haka War Dance"
+        ],
+        "upgradesTo": "Swordsman",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Jaguar",
+        "unitType": "Sword",
+        "uniqueTo": "Aztecs",
+        "replaces": "Warrior",
+        "movement": 2,
+        "strength": 8,
+        "cost": 40,
+        "obsoleteTech": "Metal Casting",
+        "promotions": [
+            "[Jaguar] ability",
+            "Woodsman"
+        ],
+        "upgradesTo": "Swordsman",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Brute",
+        "unitType": "Sword",
+        "uniqueTo": "Barbarians",
+        "replaces": "Warrior",
+        "movement": 2,
+        "strength": 8,
+        "cost": 20,
+        "obsoleteTech": "Metal Casting",
+        "upgradesTo": "Swordsman",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Archer",
+        "unitType": "Archery",
+        "movement": 2,
+        "strength": 5,
+        "rangedStrength": 7,
+        "cost": 40,
+        "requiredTech": "Archery",
+        "obsoleteTech": "Construction",
+        "upgradesTo": "Composite Bowman",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Bowman",
+        "unitType": "Archery",
+        "movement": 2,
+        "strength": 7,
+        "rangedStrength": 9,
+        "cost": 40,
+        "requiredTech": "Archery",
+        "obsoleteTech": "Construction",
+        "replaces": "Archer",
+        "uniqueTo": "Babylon",
+        "upgradesTo": "Composite Bowman",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Slinger",
+        "unitType": "Archery",
+        "uniqueTo": "Inca",
+        "replaces": "Archer",
+        "movement": 2,
+        "strength": 4,
+        "rangedStrength": 7,
+        "cost": 40,
+        "requiredTech": "Archery",
+        "obsoleteTech": "Machinery",
+        "upgradesTo": "Composite Bowman",
+        "promotions": ["Slinger Withdraw"],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Atlatlist",
+        "unitType": "Archery",
+        "movement": 2,
+        "strength": 5,
+        "rangedStrength": 9,
+        "cost": 40,
+		"promotions": ["[Atlatlist] ability"],
+        "requiredTech": "Agriculture",
+        "obsoleteTech": "Machinery",
+        "replaces": "Archer",
+        "uniqueTo": "The Maya",
+        "upgradesTo": "Composite Bowman",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Skirmisher",
+        "unitType": "Archery",
+        "uniqueTo": "Barbarians",
+        "replaces": "Archer",
+        "movement": 2,
+        "strength": 4,
+        "rangedStrength": 7,
+        "cost": 40,
+        "requiredTech": "Archery",
+        "obsoleteTech": "Machinery",
+        "upgradesTo": "Crossbowman",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Work Boats",
+        "unitType": "Civilian Water",
+        "movement": 3,
+        "cost": 40,
+        "requiredTech": "Sailing",
+        "uniques": ["[-1] Sight",
+            "Cannot enter ocean tiles <before discovering [Astronomy]>",
+            "[50]% production cost <after discovering [Astronomy]> <hidden from users>",
+            "[50]% production cost <after discovering [Refrigeration]> <hidden from users>",
+            "[50]% production cost <after discovering [Ecology]> <hidden from users>",
+            "[This Unit] gains the [Start Fishing] promotion <upon turn start> <in [City center] tiles>",
+            "[This Unit] loses the [Continue Shallows Fishing 1] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Shallows Fishing 2] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 1] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 2] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 3] promotion <upon turn start> <in [City center] tiles> <hidden from users>"
+        ]
+    },
+    {
+        "name": "Coconut Palm Dhow",
+        "unitType": "Civilian Water",
+        "uniqueTo": "Kilwa",
+        "replaces": "Work Boats",
+        "movement": 4,
+        "cost": 40,
+        "requiredTech": "Sailing",
+        "uniques": ["Comment [May enter ocean tiles\nCan undertake a trade mission with City-State, giving a small sum of gold and 5 Influence]",
+            "Can undertake a trade mission with City-State, giving a large sum of gold and [5] Influence <hidden from users>",
+			"Withdraws before melee combat <with [50]% chance>",
+            "[-90]% Gold from Great Merchant trade missions <before discovering [Astronomy]> <hidden from users>",
+            "[-80]% Gold from Great Merchant trade missions <after discovering [Astronomy]> <before discovering [Refrigeration]> <hidden from users>",
+            "[-70]% Gold from Great Merchant trade missions <after discovering [Refrigeration]> <before discovering [Ecology]> <hidden from users>",
+            "[50]% production cost <after discovering [Astronomy]> <hidden from users>",
+            "[75]% production cost <after discovering [Refrigeration]> <hidden from users>",
+            "[100]% production cost <after discovering [Ecology]> <hidden from users>",
+            "[This Unit] gains the [Start Fishing] promotion <upon turn start> <in [City center] tiles>",
+            "[This Unit] loses the [Continue Shallows Fishing 1] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Shallows Fishing 2] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 1] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 2] promotion <upon turn start> <in [City center] tiles> <hidden from users>",
+            "[This Unit] loses the [Continue Deepwater Fishing 3] promotion <upon turn start> <in [City center] tiles> <hidden from users>"
+        ]
+    },
+    {
+        "name": "Trireme",
+        "unitType": "Melee Water",
+        "movement": 4,
+        "strength": 10,
+        "cost": 45,
+        "requiredTech": "Sailing",
+        "uniques": [
+            "Cannot enter ocean tiles",
+            "Never appears as a Barbarian unit"
+        ],
+        "upgradesTo": "Caravel",
+        "obsoleteTech": "Astronomy",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Quinquereme",
+        "unitType": "Melee Water",
+        "uniqueTo": "Carthage",
+        "replaces": "Trireme",
+        "movement": 5,
+        "strength": 14,
+        "cost": 45,
+        "requiredTech": "Sailing",
+        "uniques": [
+            "Cannot enter ocean tiles",
+            "May capture killed [Water] units"
+        ],
+        "upgradesTo": "Caravel",
+        "obsoleteTech": "Astronomy",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Dromon",
+        "unitType": "Ranged Water",
+        "uniqueTo": "Byzantium",
+        "replaces": "Trireme",
+        "movement": 4,
+        "strength": 8,
+        "rangedStrength": 10,
+        "range": 2,
+        "cost": 56,
+        "requiredTech": "Sailing",
+        "uniques": [
+            "Cannot enter ocean tiles",
+            "[+50]% Strength <vs [Water] units>"
+        ],
+        "upgradesTo": "Galleass",
+        "obsoleteTech": "Navigation",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Longship",
+        "replaces": "Trireme",
+        "uniqueTo": "Denmark",
+        "unitType": "Melee Water",
+        "movement": 5,
+        "strength": 13,
+        "cost": 45,
+        "requiredTech": "Sailing",
+        "uniques": [
+            "Can move after attacking"
+        ],
+        "upgradesTo": "Caravel",
+        "obsoleteTech": "Navigation",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Galley",
+        "unitType": "Melee Water",
+        "uniqueTo": "Barbarians",
+        "movement": 3,
+        "strength": 7,
+        "cost": 40,
+        "uniques": [
+            "Cannot enter ocean tiles"
+        ],
+        "upgradesTo": "Trireme",
+        "obsoleteTech": "Astronomy",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Chariot Archer",
+        "unitType": "Archery",
+        "movement": 4,
+        "strength": 6,
+        "rangedStrength": 10,
+        "cost": 56,
+        "requiredTech": "The Wheel",
+        "requiredResource": "Horses",
+        "upgradesTo": "Crossbowman",
+        "obsoleteTech": "Machinery",
+        "uniques": [
+            "No defensive terrain bonus",
+            "Rough terrain penalty",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Horse Archer",
+        "unitType": "Ranged Mounted",
+        "uniqueTo": "The Huns",
+        "replaces": "Chariot Archer",
+        "movement": 4,
+        "strength": 7,
+        "rangedStrength": 11,
+        "cost": 56,
+        "requiredTech": "The Wheel",
+		"requiredResource": "Horses",
+        "upgradesTo": "Crossbowman",
+        "obsoleteTech": "Printing Press",
+        "uniques": ["No defensive terrain bonus",
+			"Can move after attacking",
+			"[-33]% Strength <vs cities> <when attacking>"],
+        "promotions": [
+            "Accuracy I"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "War Chariot",
+        "unitType": "Archery",
+        "uniqueTo": "Egypt",
+        "replaces": "Chariot Archer",
+        "movement": 5,
+        "strength": 6,
+        "rangedStrength": 10,
+        "cost": 56,
+        "requiredTech": "The Wheel",
+        "upgradesTo": "Crossbowman",
+        "obsoleteTech": "Machinery",
+        "uniques": [
+            "No defensive terrain bonus",
+            "Rough terrain penalty"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "War Elephant",
+        "unitType": "Ranged Mounted",
+        "uniqueTo": "India",
+        "replaces": "Chariot Archer",
+        "movement": 3,
+        "strength": 11,
+        "rangedStrength": 10,
+        "cost": 72,
+        "requiredTech": "The Wheel",
+        "upgradesTo": "Crossbowman",
+        "obsoleteTech": "Machinery",
+        "uniques": [
+            "No defensive terrain bonus"
+        ],
+        "attackSound": "elephant"
+    },
+    {
+        "name": "Spearman",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 11,
+        "cost": 56,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Civil Service",
+        "upgradesTo": "Pikeman",
+        "promotions": [
+            "Spear Unit ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Hoplite",
+        "unitType": "Sword",
+        "replaces": "Spearman",
+        "uniqueTo": "Greece",
+        "movement": 2,
+        "strength": 14,
+        "cost": 56,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Civil Service",
+        "upgradesTo": "Pikeman",
+        "promotions": [
+            "Spear Unit ability",
+			"[Hoplite] ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Persian Immortal",
+        "unitType": "Sword",
+        "replaces": "Spearman",
+        "uniqueTo": "Persia",
+        "movement": 2,
+        "strength": 14,
+        "cost": 56,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Metallurgy",
+        "upgradesTo": "Pikeman",
+        "promotions": [
+            "[Persian Immortal] ability",
+            "Spear Unit ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Battering Ram",
+        "unitType": "Sword",
+        "replaces": "Spearman",
+        "uniqueTo": "The Huns",
+        "movement": 2,
+        "strength": 10,
+        "cost": 75,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Physics",
+        "upgradesTo": "Trebuchet",
+        "uniques": [
+            "[+300]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "[-33]% Strength <when defending>",
+            "[-1] Sight",
+            "Can only attack [City] units"
+        ],
+        "promotions": [
+            "Cover I"
+        ],
+        "attackSound": "throw"
+    },
+    {
+        "name": "Pictish Warrior",
+        "unitType": "Sword",
+        "replaces": "Spearman",
+        "uniqueTo": "Celts",
+        "movement": 2,
+        "strength": 11,
+        "cost": 56,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Metallurgy",
+        "upgradesTo": "Pikeman",
+        "uniques": [
+            "Earn [50]% of killed [Military] unit's [Strength] as [Faith]"
+        ],
+        "promotions": [
+            "Pictish Courage"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Marauder",
+        "unitType": "Sword",
+        "replaces": "Spearman",
+        "uniqueTo": "Barbarians",
+        "movement": 2,
+        "strength": 10,
+        "cost": 56,
+        "requiredTech": "Bronze Working",
+        "obsoleteTech": "Civil Service",
+        "upgradesTo": "Pikeman",
+        "promotions": [
+            "Spear Unit ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Horseman",
+        "unitType": "Mounted",
+        "movement": 4,
+        "strength": 12,
+        "cost": 75,
+        "requiredTech": "Horseback Riding",
+        "requiredResource": "Horses",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Chivalry",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "horse"
+    },
+    {
+        "name": "African Forest Elephant",
+        "unitType": "Mounted",
+        "uniqueTo": "Carthage",
+        "replaces": "Horseman",
+        "movement": 3,
+        "strength": 18,
+        "cost": 100,
+        "requiredTech": "Horseback Riding",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Military Science",
+        "promotions": [
+            "Great Generals II"
+        ],
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "[-10]% Strength for enemy [Military] units in adjacent [All] tiles"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "elephant"
+    },
+    {
+        "name": "Azatavrear",
+        "unitType": "Mounted",
+        "uniqueTo": "Armenia",
+        "replaces": "Horseman",
+        "movement": 4,
+        "strength": 17,
+        "cost": 100,
+        "requiredTech": "Horseback Riding",
+        "upgradesTo": "Cavalry",
+        "obsoleteTech": "Military Science",
+        "uniques": [
+            "Comment [Gains 9 Strength and costs 210 [Production] upon discovering [Chivalry]\nGains 15 Strength and costs 290 [Production] upon discovering [Military Science]\nBonus damage from Spear units halved\nDouble [Horses] cost and +200% Maintenance costs]",
+			"Consumes [2] [Horses] <hidden from users>",
+            "[+9] Strength <after discovering [Chivalry]> <hidden from users>",
+            "[75]% production cost <after discovering [Chivalry]> <hidden from users>",
+            "[+15]% Strength <after discovering [Military Science]> <hidden from users>",
+            "[38]% production cost <after discovering [Military Science]> <hidden from users>",
+			"[+200]% maintenance costs <hidden from users>",
+			"[+25]% Strength <vs [Spear Unit ability]> <hidden from users>",
+			"[-50]% Strength <vs cities> <when attacking>",
+            "Can move after attacking"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "horse"
+    },
+    {
+        "name": "Cataphract",
+        "unitType": "Mounted",
+        "uniqueTo": "Byzantium",
+        "replaces": "Horseman",
+        "movement": 3,
+        "strength": 16,
+        "cost": 80,
+        "requiredTech": "Horseback Riding",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Military Science",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "[+50]% Strength <vs [Spear Unit ability]>"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "horse"
+    },
+    {
+        "name": "Lamtuna Rider",
+        "uniqueTo": "Almoravids",
+        "replaces": "Horseman",
+        "unitType": "Mounted",
+        "movement": 4,
+        "strength": 14,
+        "cost": 75,
+        "requiredTech": "Horseback Riding",
+        "requiredResource": "Horses",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Military Science",
+        "uniques": ["Can move after attacking",
+            "[-33]% Strength <vs cities> <when attacking>"],
+		"promotions": ["[Lamtuna Rider] ability"],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Lamellar Lancer",
+        "uniqueTo": "Tibet",
+        "replaces": "Horseman",
+        "unitType": "Mounted",
+        "movement": 3,
+        "strength": 12,
+        "cost": 85,
+        "requiredTech": "Horseback Riding",
+        "requiredResource": "Horses",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Chivalry",
+        "uniques": [
+            "Can move after attacking",
+            "[-33]% Strength <vs cities> <when attacking>"
+        ],
+        "hurryCostModifier": 20,
+        "promotions": [
+            "Altitude training"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Catapult",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 7,
+        "rangedStrength": 8,
+        "cost": 75,
+        "requiredTech": "Mathematics",
+        "obsoleteTech": "Physics",
+        "upgradesTo": "Trebuchet",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "throw"
+    },
+    {
+        "name": "Mounted Stone-Thrower",
+        "replaces": "Catapult",
+        "uniqueTo": "Timurids",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 8,
+        "rangedStrength": 8,
+        "cost": 85,
+        "requiredTech": "Mathematics",
+        "obsoleteTech": "Chemistry",
+        "upgradesTo": "Trebuchet",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+			"Unavailable <when number of [Horses] is less than [1]>"
+        ],
+        "promotions": ["[Mounted Stone-Thrower] ability"],
+        "hurryCostModifier": 20,
+        "attackSound": "throw"
+    },
+    {
+        "name": "Composite Bowman",
+        "unitType": "Archery",
+        "movement": 2,
+        "strength": 6,
+        "rangedStrength": 11,
+        "cost": 75,
+        "uniques": [
+            "No defensive terrain bonus"
+        ],
+        "requiredTech": "Construction",
+        "obsoleteTech": "Machinery",
+        "upgradesTo": "Crossbowman",
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Swordsman",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 12,
+        "cost": 70,
+        "requiredTech": "Iron Working",
+        "upgradesTo": "Longswordsman",
+        "obsoleteTech": "Steel",
+        "requiredResource": "Iron",
+        "hurryCostModifier": 20,
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Berserker",
+        "unitType": "Sword",
+        "replaces": "Longswordsman",
+        "uniqueTo": "Denmark",
+        "movement": 3,
+        "strength": 24,
+        "cost": 120,
+        "requiredTech": "Metal Casting",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Rifling",
+        "requiredResource": "Iron",
+        "promotions": [
+            "Amphibious"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Legion",
+        "unitType": "Sword",
+        "uniqueTo": "Rome",
+        "replaces": "Swordsman",
+        "movement": 2,
+        "strength": 13,
+        "cost": 65,
+        "requiredTech": "Iron Working",
+        "upgradesTo": "Longswordsman",
+        "obsoleteTech": "Gunpowder",
+        "requiredResource": "Iron",
+        "uniques": [
+            "Can build [Road] improvements on tiles",
+            "Can build [Fort] improvements on tiles"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Mohawk Warrior",
+        "unitType": "Sword",
+        "uniqueTo": "Iroquois",
+        "replaces": "Swordsman",
+        "movement": 3,
+        "strength": 12,
+        "cost": 70,
+        "requiredTech": "Iron Working",
+        "upgradesTo": "Longswordsman",
+        "obsoleteTech": "Gunpowder",
+        "hurryCostModifier": 20,
+        "promotions": [
+            "[Mohawk Warrior] ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Pikeman",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 16,
+        "cost": 90,
+        "requiredTech": "Civil Service",
+        "upgradesTo": "Lancer",
+        "obsoleteTech": "Metallurgy",
+        "promotions": [
+            "Spear Unit ability"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Landsknecht",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 16,
+        "cost": 90,
+        "uniques": ["Unbuildable",
+			"Unavailable"],
+        "upgradesTo": "Lancer",
+        "obsoleteTech": "Replaceable Parts",
+        "attackSound": "metalhit",
+		"promotions": [
+            "Spear Unit ability",
+			"Mercenary"
+        ]
+    },
+    {
+        "name": "Galleass",
+        "unitType": "Ranged Water",
+        "movement": 3,
+        "strength": 16,
+        "rangedStrength": 17,
+        "cost": 100,
+        "requiredTech": "Compass",
+        "obsoleteTech": "Navigation",
+        "upgradesTo": "Frigate",
+        "uniques": [
+            "Cannot enter ocean tiles"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Knight",
+        "unitType": "Mounted",
+        "movement": 4,
+        "strength": 20,
+        "cost": 120,
+        "requiredTech": "Chivalry",
+        "obsoleteTech": "Military Science",
+        "upgradesTo": "Cavalry",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "Never appears as a Barbarian unit",
+            "Unavailable <for [Armenia] Civilizations> <hidden from users>"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Bajorija Knight",
+        "replaces": "Knight",
+        "uniqueTo": "Lithuania",
+        "unitType": "Mounted",
+        "movement": 3,
+        "strength": 22,
+        "cost": 120,
+        "requiredTech": "Chivalry",
+        "obsoleteTech": "Military Science",
+        "upgradesTo": "Cavalry",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Comment [Ignores enemy unit combat buffs from Just War and Defender Of The Faith]",
+            "Can move after attacking",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "[Bajorija Knight] ability"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Conquistador",
+        "unitType": "Mounted",
+        "replaces": "Knight",
+        "uniqueTo": "Spain",
+        "movement": 4,
+        "strength": 22,
+        "cost": 135,
+        "requiredTech": "Chivalry",
+        "requiredResource": "Horses",
+        "upgradesTo": "Cavalry",
+        "obsoleteTech": "Military Science",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Founds a new city <on foreign continents>",
+            "[+2] Sight"
+        ],
+        "promotions": [
+            "[Conquistador] ability"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Naresuan's Elephant",
+        "unitType": "Mounted",
+        "replaces": "Knight",
+        "uniqueTo": "Siam",
+        "movement": 3,
+        "strength": 31,
+        "cost": 160,
+        "requiredTech": "Chivalry",
+        "obsoleteTech": "Military Science",
+        "upgradesTo": "Cavalry",
+        "uniques": [
+            "No defensive terrain bonus",
+            "[-66]% Strength <vs cities> <when attacking>"
+        ],
+        "attackSound": "elephant"
+    },
+    {
+        "name": "Mandekalu Cavalry",
+        "unitType": "Mounted",
+        "replaces": "Knight",
+        "uniqueTo": "Songhai",
+        "movement": 4,
+        "strength": 22,
+        "cost": 110,
+        "requiredTech": "Chivalry",
+        "requiredResource": "Horses",
+        "upgradesTo": "Cavalry",
+        "obsoleteTech": "Military Science",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+			"[-33]% Strength <vs cities> <when attacking>"
+        ],
+        "attackSound": "horse",
+		"promotions": ["[Mandekalu Cavalry] ability"]
+    },
+    {
+        "name": "Timurid Cavalry",
+        "unitType": "Mounted",
+        "replaces": "Knight",
+        "uniqueTo": "Timurids",
+        "movement": 4,
+        "strength": 20,
+        "cost": 130,
+        "requiredTech": "Chivalry",
+        "obsoleteTech": "Combustion",
+        "upgradesTo": "Cavalry",
+        "requiredResource": "Horses",
+        "uniques": ["Before engaging in combat performs an extra ranged attack with [50]% of melee combat strength",
+			"[+20]% Strength <when attacking>",
+			"[-40]% Strength <when defending>",
+            "Can move after attacking",
+            "No defensive terrain bonus"],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Templar Knight",
+        "unitType": "Mounted",
+        "replaces": "Knight",
+        "uniqueTo": "Crusader States",
+        "movement": 3,
+        "strength": 20,
+        "cost": 135,
+        "requiredTech": "Chivalry",
+        "obsoleteTech": "Combustion",
+        "upgradesTo": "Cavalry",
+		"requiredResource": "Horses",
+        "uniques": ["Can Spread Religion <for [3] movement> <[1] times> <in [non-[Lithuania]] tiles>",
+			"Takes your religion over the one in their birth city",
+			"Can be purchased for [225] [Faith] [in all cities in which the majority religion is a major religion]",
+			"Religious Unit",
+			"[+15]% Strength <when attacking> <in [Enemy] tiles>",
+			"[-48]% Strength <vs cities> <when attacking>",
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "horse",
+		"religiousStrength": 1000
+    },
+    {
+        "name": "Crossbowman",
+        "unitType": "Archery",
+        "movement": 2,
+        "strength": 12,
+        "rangedStrength": 16,
+        "cost": 105,
+        "uniques": [
+            "No defensive terrain bonus"
+        ],
+        "requiredTech": "Machinery",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "attackSound": "crossbow"
+    },
+    {
+        "name": "Chu-Ko-Nu",
+        "unitType": "Archery",
+        "uniqueTo": "Tang",
+        "movement": 2,
+        "strength": 10,
+        "rangedStrength": 11,
+        "replaces": "Crossbowman",
+        "cost": 110,
+        "requiredTech": "Machinery",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "promotions": [
+            "[Chu-Ko-Nu] ability"
+        ],
+        "attackSound": "crossbow"
+    },
+    {
+        "name": "Longbowman",
+        "unitType": "Archery",
+        "range": 2,
+        "movement": 2,
+        "strength": 12,
+        "rangedStrength": 16,
+        "replaces": "Crossbowman",
+        "uniqueTo": "England",
+        "cost": 110,
+        "requiredTech": "Machinery",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "promotions": [
+            "Extended Range"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Camel Archer",
+        "unitType": "Ranged Mounted",
+        "replaces": "Crossbowman",
+        "uniqueTo": "Arabia",
+        "movement": 4,
+        "strength": 14,
+        "rangedStrength": 19,
+        "cost": 120,
+        "requiredTech": "Machinery",
+        "requiredResource": "Horses",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "uniques": ["Can move after attacking"],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Keshik",
+        "unitType": "Ranged Mounted",
+        "replaces": "Crossbowman",
+        "uniqueTo": "Mongolia",
+        "movement": 5,
+        "strength": 14,
+        "rangedStrength": 17,
+        "cost": 120,
+        "requiredTech": "Chivalry",
+        "requiredResource": "Horses",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "promotions": [
+            "Great Generals I",
+            "Quick Study"
+        ],
+        "attackSound": "arrow"
+    },
+    {
+        "name": "Turcopole",
+        "unitType": "Ranged Mounted",
+        "movement": 4,
+        "strength": 15,
+        "rangedStrength": 15,
+        "cost": 120,
+        "uniques": [
+			"Can move after attacking",
+			"Unbuildable",
+            "No defensive terrain bonus"
+        ],
+        "requiredTech": "Machinery",
+        "upgradesTo": "Gatling Gun",
+        "obsoleteTech": "Industrialization",
+        "attackSound": "crossbow"
+    },
+    {
+        "name": "Trebuchet",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 12,
+        "rangedStrength": 14,
+        "cost": 120,
+        "requiredTech": "Physics",
+        "obsoleteTech": "Chemistry",
+        "upgradesTo": "Cannon",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "throw"
+    },
+    {
+        "name": "Haiqiu",
+        "unitType": "Siege",
+        "replaces": "Trebuchet",
+        "uniqueTo": "Song",
+        "movement": 2,
+        "strength": 12,
+        "rangedStrength": 17,
+        "cost": 130,
+        "requiredTech": "Physics",
+        "obsoleteTech": "Chemistry",
+        "upgradesTo": "Cannon",
+        "uniques": [
+            "[+150]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit",
+			"Double movement in [{River} {Forest}]",
+            "Double movement in [{River} {Jungle}]",
+            "Double movement in [{River} {Hill}]",
+			"Double movement in [{River} {Marsh}]",
+			"May travel on Water tiles without embarking"
+        ],
+        "attackSound": "throw"
+    },
+    {
+        "name": "Hwach'a",
+        "unitType": "Siege",
+        "replaces": "Trebuchet",
+        "uniqueTo": "Korea",
+        "movement": 2,
+        "strength": 11,
+        "rangedStrength": 24,
+        "cost": 120,
+        "requiredTech": "Physics",
+        "obsoleteTech": "Chemistry",
+        "upgradesTo": "Cannon",
+        "uniques": [
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+			"[+50]% Strength <vs cities> <when attacking>"
+        ],
+        "attackSound": "throw"
+    },
+    {
+        "name": "Longswordsman",
+        "unitType": "Sword",
+        "movement": 2,
+        "strength": 16,
+        "cost": 100,
+        "requiredTech": "Metal Casting",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Gunpowder",
+        "requiredResource": "Iron",
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Samurai",
+        "unitType": "Sword",
+        "replaces": "Longswordsman",
+        "uniqueTo": "Japan",
+        "movement": 2,
+        "strength": 16,
+        "cost": 100,
+        "requiredTech": "Metal Casting",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Gunpowder",
+        "requiredResource": "Iron",
+        "promotions": [
+            "Shock I",
+            "Great Generals II"
+        ],
+        "uniques": [
+            "Can instantly construct a [Fishing Boats] improvement"
+        ],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Berserker",
+        "unitType": "Sword",
+        "replaces": "Longswordsman",
+        "uniqueTo": "Denmark",
+        "movement": 2,
+        "strength": 18,
+        "cost": 100,
+        "requiredTech": "Metal Casting",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Metallurgy",
+        "requiredResource": "Iron",
+        "uniques": ["No damage penalty for wounded units <for [Berserker] units>"],
+        "promotions": [
+            "Amphibious"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Fire Lance Infantry",
+        "unitType": "Sword",
+        "replaces": "Longswordsman",
+        "uniqueTo": "Song",
+        "movement": 2,
+        "strength": 16,
+        "cost": 100,
+        "requiredTech": "Metal Casting",
+        "requiredResource": "Iron",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Gunpowder",
+        "uniques": ["Before engaging in combat performs an extra ranged attack with [50]% of melee combat strength"],
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Khevsur Warrior",
+        "unitType": "Sword",
+        "replaces": "Longswordsman",
+        "uniqueTo": "Georgia",
+        "movement": 2,
+        "strength": 16,
+        "cost": 100,
+        "requiredTech": "Metal Casting",
+        "upgradesTo": "Musketman",
+        "obsoleteTech": "Gunpowder",
+        "promotions": [
+            "Khridoli"
+        ],
+        "requiredResource": "Iron",
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Caravel",
+        "unitType": "Melee Water",
+        "movement": 4,
+        "strength": 20,
+        "cost": 120,
+        "requiredTech": "Astronomy",
+        "upgradesTo": "Ironclad",
+        "obsoleteTech": "Combustion",
+        "uniques": [
+            "[+1] Sight",
+            "Withdraws before melee combat <with [80]% chance>"
+        ],
+        "hurryCostModifier": 30,
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Turtle Ship",
+        "unitType": "Melee Water",
+        "replaces": "Caravel",
+        "uniqueTo": "Korea",
+        "movement": 4,
+        "strength": 36,
+        "cost": 120,
+        "requiredTech": "Astronomy",
+        "upgradesTo": "Ironclad",
+        "obsoleteTech": "Combustion",
+        "uniques": [
+            "Cannot enter ocean tiles"
+        ],
+        "hurryCostModifier": 30,
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Musketman",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 24,
+        "cost": 150,
+        "requiredTech": "Gunpowder",
+        "upgradesTo": "Rifleman",
+        "obsoleteTech": "Rifling",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Janissary",
+        "unitType": "Gunpowder",
+        "replaces": "Musketman",
+        "uniqueTo": "The Ottomans",
+        "movement": 2,
+        "strength": 24,
+        "cost": 150,
+        "requiredTech": "Gunpowder",
+        "upgradesTo": "Rifleman",
+        "obsoleteTech": "Rifling",
+        "promotions": [
+            "[Janissary] ability"
+        ],
+        "attackSound": "shot"
+    },
+	{
+		"name": "Tercio",
+		"unitType": "Gunpowder",
+		"replaces": "Musketman",
+		"uniqueTo": "Spain",
+		"movement": 2,
+		"strength": 27,
+		"cost": 160,
+		"requiredTech": "Gunpowder",
+		"upgradesTo": "Rifleman",
+		"obsoleteTech": "Replaceable Parts",
+		"promotions": ["[Tercio] ability",
+			"Spear Unit ability"],
+		"attackSound": "shot"
+	},
+    {
+        "name": "Privateer",
+        "unitType": "Melee Water",
+        "movement": 5,
+        "strength": 25,
+        "cost": 150,
+        "requiredTech": "Navigation",
+        "upgradesTo": "Destroyer",
+        "promotions": [
+            "Coastal Raider I",
+            "[Privateer] ability"
+        ],
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Sea Beggar",
+        "unitType": "Melee Water",
+        "replaces": "Privateer",
+        "uniqueTo": "The Netherlands",
+        "movement": 6,
+        "strength": 30,
+        "cost": 150,
+        "requiredTech": "Navigation",
+        "upgradesTo": "Destroyer",
+        "uniques": [
+            "[+33]% Health from pillaging tiles",
+            "Can move after attacking"
+        ],
+        "promotions": [
+            "Coastal Raider I",
+            "Supply",
+            "[Privateer] ability"
+        ],
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Frigate",
+        "unitType": "Ranged Water",
+        "movement": 5,
+        "strength": 25,
+        "rangedStrength": 28,
+        "cost": 185,
+        "requiredResource": "Iron",
+        "requiredTech": "Navigation",
+        "obsoleteTech": "Electronics",
+        "upgradesTo": "Battleship",
+        "hurryCostModifier": 20,
+        "attackSound": "shipCannonVolley"
+    },
+    {
+        "name": "Djong",
+        "uniqueTo": "Majapahit",
+        "replaces": "Frigate",
+        "unitType": "Ranged Water",
+        "movement": 4,
+        "strength": 35,
+        "rangedStrength": 35,
+        "cost": 250,
+        "requiredResource": "Iron",
+        "requiredTech": "Navigation",
+        "obsoleteTech": "Electronics",
+		"uniques": ["[+10]% Strength bonus for [{Friendly} {Water}] units within [1] tiles",
+			"[-5]% Strength bonus for [{Friendly} {Djong}] units within [1] tiles",
+			"[-20]% Strength for enemy [Water] units in adjacent [Water] tiles"
+			],
+        "upgradesTo": "Battleship",
+        "hurryCostModifier": 25,
+        "attackSound": "shipCannonVolley"
+    },
+    {
+        "name": "Nau",
+        "uniqueTo": "Portugal",
+        "replaces": "Frigate",
+        "unitType": "Ranged Water",
+        "movement": 6,
+        "strength": 28,
+        "rangedStrength": 28,
+        "cost": 185,
+        "requiredResource": "Iron",
+        "requiredTech": "Navigation",
+        "obsoleteTech": "Electronics",
+        "uniques": ["Transfer Movement to [Civilian]",
+			"[+5] HP when healing"
+        ],
+        "upgradesTo": "Battleship",
+        "hurryCostModifier": 20,
+        "attackSound": "shipCannonVolley"
+    },
+    {
+        "name": "Ship of the Line",
+        "unitType": "Ranged Water",
+        "replaces": "Frigate",
+        "uniqueTo": "England",
+        "movement": 5,
+        "strength": 30,
+        "rangedStrength": 35,
+        "cost": 185,
+        "requiredResource": "Iron",
+        "uniques": [
+            "[+1] Sight"
+        ],
+        "requiredTech": "Navigation",
+        "obsoleteTech": "Electronics",
+        "upgradesTo": "Battleship",
+        "hurryCostModifier": 20,
+        "attackSound": "shipCannonVolley"
+    },
+    {
+        "name": "Lancer",
+        "unitType": "Mounted",
+        "movement": 4,
+        "strength": 25,
+        "cost": 185,
+        "requiredTech": "Metallurgy",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Formation I"
+        ],
+        "upgradesTo": "Anti-Tank Gun",
+        "obsoleteTech": "Combined Arms",
+        "attackSound": "horse"
+    },
+    {
+        "name": "Hakkapeliitta",
+        "unitType": "Mounted",
+        "replaces": "Lancer",
+        "uniqueTo": "Sweden",
+        "movement": 4,
+        "strength": 25,
+        "cost": 185,
+        "requiredTech": "Metallurgy",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>"
+        ],
+        "promotions": [
+            "[Hakkapeliitta] ability",
+            "Formation I"
+        ],
+        "upgradesTo": "Anti-Tank Gun",
+        "obsoleteTech": "Combined Arms",
+        "attackSound": "horse"
+    },
+    {
+        "name": "Sipahi",
+        "unitType": "Mounted",
+        "replaces": "Lancer",
+        "uniqueTo": "The Ottomans",
+        "movement": 5,
+        "strength": 25,
+        "cost": 185,
+        "requiredTech": "Metallurgy",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+			"[Sipahi] ability",
+            "Formation I"
+        ],
+        "upgradesTo": "Anti-Tank Gun",
+        "obsoleteTech": "Combined Arms",
+        "attackSound": "horse"
+    },
+    {
+        "name": "Zamburakchi",
+        "unitType": "Ranged Mounted",
+        "replaces": "Lancer",
+        "uniqueTo": "Safavids",
+		"range": 1,
+        "movement": 4,
+        "strength": 21,
+		"rangedStrength": 30,
+        "cost": 200,
+        "requiredTech": "Metallurgy",
+        "requiredResource": "Horses",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+			"[-33]% Strength <vs cities>",
+            "Never appears as a Barbarian unit"
+        ],
+        "upgradesTo": "Anti-Tank Gun",
+        "obsoleteTech": "Combined Arms",
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Cannon",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 14,
+        "rangedStrength": 20,
+        "cost": 185,
+        "requiredTech": "Chemistry",
+        "upgradesTo": "Artillery",
+        "obsoleteTech": "Dynamite",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "cannon"
+    },
+    {
+        "name": "Gatling Gun",
+        "unitType": "Ranged Gunpowder",
+        "range": 1,
+        "movement": 2,
+        "strength": 30,
+        "rangedStrength": 30,
+        "cost": 225,
+        "requiredTech": "Industrialization",
+        "upgradesTo": "Machine Gun",
+        "obsoleteTech": "Ballistics",
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Rifleman",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 34,
+        "cost": 225,
+        "requiredTech": "Rifling",
+        "obsoleteTech": "Replaceable Parts",
+        "upgradesTo": "Great War Infantry",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Norwegian Ski Infantry",
+        "unitType": "Gunpowder",
+        "replaces": "Rifleman",
+        "uniqueTo": "Norway",
+        "movement": 2,
+        "strength": 34,
+        "cost": 225,
+        "requiredTech": "Rifling",
+        "obsoleteTech": "Replaceable Parts",
+        "upgradesTo": "Great War Infantry",
+        "promotions": [
+            "[Norwegian Ski Infantry] ability",
+            "Drill I",
+            "Drill II"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Carolean",
+        "unitType": "Gunpowder",
+        "replaces": "Rifleman",
+        "uniqueTo": "Sweden",
+        "movement": 2,
+        "strength": 34,
+        "cost": 225,
+        "requiredTech": "Rifling",
+        "obsoleteTech": "Replaceable Parts",
+        "upgradesTo": "Great War Infantry",
+        "promotions": [
+            "March"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Mehal Sefari",
+        "unitType": "Gunpowder",
+        "replaces": "Rifleman",
+        "uniqueTo": "Ethiopia",
+        "movement": 2,
+        "strength": 34,
+        "cost": 200,
+        "requiredTech": "Rifling",
+        "obsoleteTech": "Replaceable Parts",
+        "upgradesTo": "Great War Infantry",
+        "promotions": [
+            "Drill I",
+            "Home Sweet Home"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Cavalry",
+        "unitType": "Mounted",
+        "movement": 4,
+        "strength": 34,
+        "cost": 225,
+        "requiredTech": "Military Science",
+        "obsoleteTech": "Combustion",
+        "requiredResource": "Horses",
+        "upgradesTo": "Landship",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "Never appears as a Barbarian unit",
+            "Unavailable <for [Almoravids] Civilizations> <hidden from users>"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Cossack",
+        "unitType": "Mounted",
+        "replaces": "Cavalry",
+        "uniqueTo": "Russia",
+        "movement": 4,
+        "strength": 36,
+        "cost": 225,
+        "requiredTech": "Military Science",
+        "obsoleteTech": "Combustion",
+        "requiredResource": "Horses",
+        "upgradesTo": "Landship",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+			"[+20]% to Flank Attack bonuses"
+        ],
+        "promotions": [
+            "[Cossack] ability"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Hussar",
+        "unitType": "Mounted",
+        "replaces": "Cavalry",
+        "uniqueTo": "Austria",
+        "movement": 5,
+        "strength": 34,
+        "cost": 225,
+        "requiredTech": "Military Science",
+        "obsoleteTech": "Combustion",
+        "requiredResource": "Horses",
+        "upgradesTo": "Landship",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "[+1] Sight"
+        ],
+        "promotions": [
+            "[Hussar] ability"
+        ],
+        "attackSound": "horse"
+    },
+    {
+        "name": "Ironclad",
+        "unitType": "Melee Water",
+        "movement": 3,
+        "strength": 45,
+        "cost": 250,
+        "requiredTech": "Steam Power",
+        "requiredResource": "Coal",
+        "upgradesTo": "Destroyer",
+        "obsoleteTech": "Combustion",
+        "uniques": [
+            "[+33]% Strength <vs cities>",
+            "Double movement in [Coast]",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "shipguns"
+    },
+    {
+        "name": "Artillery",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 21,
+        "rangedStrength": 28,
+        "range": 3,
+        "cost": 320,
+        "requiredTech": "Dynamite",
+        "upgradesTo": "Rocket Artillery",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "Must set up to ranged attack",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "artillery"
+    },
+    {
+        "name": "Submarine",
+        "unitType": "Submarine",
+        "movement": 5,
+        "strength": 35,
+        "rangedStrength": 60,
+        "cost": 325,
+        "requiredTech": "Refrigeration",
+        "upgradesTo": "Nuclear Submarine",
+        "uniques": [
+            "[+75]% Strength <when attacking>",
+            "Can only attack [Water] tiles",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "torpedo"
+    },
+    {
+        "name": "Great War Infantry",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 50,
+        "cost": 320,
+        "requiredTech": "Replaceable Parts",
+        "upgradesTo": "Infantry",
+        "obsoleteTech": "Plastics",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Foreign Legion",
+        "unitType": "Gunpowder",
+        "replaces": "Great War Infantry",
+        "uniqueTo": "France",
+        "movement": 3,
+        "strength": 50,
+        "cost": 320,
+        "requiredTech": "Replaceable Parts",
+        "upgradesTo": "Infantry",
+        "obsoleteTech": "Plastics",
+        "promotions": [
+            "[Foreign Legion] ability"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Triplane",
+        "unitType": "Fighter",
+        "movement": 1,
+        "strength": 35,
+        "rangedStrength": 35,
+        "range": 5,
+        "interceptRange": 5,
+        "cost": 325,
+        "requiredTech": "Flight",
+        "requiredResource": "Oil",
+        "upgradesTo": "Fighter",
+        "obsoleteTech": "Radar",
+        "uniques": [
+            "[50]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Bomber] units>",
+            "[+150]% Strength <vs [Helicopter] units>"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Great War Bomber",
+        "unitType": "Bomber",
+        "movement": 1,
+        "strength": 50,
+        "rangedStrength": 50,
+        "range": 6,
+        "cost": 325,
+        "requiredTech": "Flight",
+        "requiredResource": "Oil",
+        "upgradesTo": "Bomber",
+        "obsoleteTech": "Radar",
+        "attackSound": "bombing"
+    },
+    {
+        "name": "Infantry",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 70,
+        "cost": 375,
+        "requiredTech": "Plastics",
+        "upgradesTo": "Mechanized Infantry",
+        "obsoleteTech": "Mobile Tactics",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Carrier",
+        "unitType": "Aircraft Carrier",
+        "movement": 5,
+        "strength": 40,
+        "cost": 375,
+        "requiredTech": "Electronics",
+        "uniques": [
+            "Cannot attack",
+            "Can carry [2] [Aircraft] units"
+        ]
+    },
+    {
+        "name": "Battleship",
+        "unitType": "Ranged Water",
+        "movement": 5,
+        "strength": 55,
+        "rangedStrength": 55,
+        "range": 3,
+        "cost": 375,
+        "requiredResource": "Oil",
+        "requiredTech": "Electronics",
+        "uniques": [
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "shipguns"
+    },
+    {
+        "name": "Machine Gun",
+        "unitType": "Ranged Gunpowder",
+        "range": 1,
+        "movement": 2,
+        "strength": 60,
+        "rangedStrength": 60,
+        "cost": 350,
+        "requiredTech": "Ballistics",
+        "upgradesTo": "Mechanized Infantry",
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Anti-Aircraft Gun",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "interceptRange": 2,
+        "strength": 50,
+        "cost": 375,
+        "requiredTech": "Ballistics",
+        "upgradesTo": "Mobile SAM",
+        "obsoleteTech": "Rocketry",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Air] units>",
+            "[+150]% Strength <vs [Helicopter] units>",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Landship",
+        "unitType": "Armored",
+        "movement": 4,
+        "strength": 60,
+        "cost": 350,
+        "requiredTech": "Combustion",
+        "requiredResource": "Oil",
+        "upgradesTo": "Tank",
+        "obsoleteTech": "Combined Arms",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Destroyer",
+        "unitType": "Melee Water",
+        "movement": 6,
+        "strength": 55,
+        "interceptRange": 2,
+        "cost": 375,
+        "requiredTech": "Combustion",
+        "uniques": [
+            "Can see invisible [Submarine] units",
+            "[40]% chance to intercept air attacks",
+            "Withdraws before melee combat <with [80]% chance>",
+            "[+100]% Strength <vs [Submarine] units>"
+        ],
+        "attackSound": "shipguns"
+    },
+    {
+        "name": "Marine",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 65,
+        "cost": 400,
+        "requiredTech": "Pharmaceuticals",
+        "promotions": [
+            "Amphibious"
+        ],
+        "uniques": [
+            "[+1] Sight <when [Embarked]>",
+            "[+100]% Strength <when defending> <when [Embarked]>"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Fighter",
+        "unitType": "Fighter",
+        "movement": 1,
+        "strength": 45,
+        "rangedStrength": 45,
+        "range": 8,
+        "interceptRange": 8,
+        "cost": 375,
+        "requiredTech": "Radar",
+        "requiredResource": "Oil",
+        "upgradesTo": "Jet Fighter",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Bomber] units>",
+            "[+150]% Strength <vs [Helicopter] units>"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Bomber",
+        "unitType": "Bomber",
+        "movement": 1,
+        "strength": 65,
+        "rangedStrength": 65,
+        "range": 10,
+        "cost": 375,
+        "requiredTech": "Radar",
+        "requiredResource": "Oil",
+        "upgradesTo": "Stealth Bomber",
+        "attackSound": "bombing"
+    },
+    {
+        "name": "B17",
+        "unitType": "Bomber",
+        "replaces": "Bomber",
+        "uniqueTo": "America",
+        "movement": 1,
+        "strength": 70,
+        "rangedStrength": 70,
+        "range": 10,
+        "cost": 375,
+        "requiredTech": "Radar",
+        "requiredResource": "Oil",
+        "promotions": [
+            "Evasion",
+            "Siege I"
+        ],
+        "upgradesTo": "Stealth Bomber",
+        "attackSound": "bombing"
+    },
+    {
+        "name": "Paratrooper",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 65,
+        "cost": 375,
+        "requiredTech": "Radar",
+        "uniques": [
+            "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Tank",
+        "unitType": "Armored",
+        "movement": 5,
+        "strength": 70,
+        "cost": 375,
+        "requiredTech": "Combined Arms",
+        "requiredResource": "Oil",
+        "upgradesTo": "Modern Armor",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Panzer",
+        "unitType": "Armored",
+        "uniqueTo": "Germany",
+        "replaces": "Tank",
+        "movement": 6,
+        "strength": 80,
+        "cost": 375,
+        "requiredTech": "Combined Arms",
+        "requiredResource": "Oil",
+        "upgradesTo": "Modern Armor",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Anti-Tank Gun",
+        "unitType": "Gunpowder",
+        "movement": 2,
+        "strength": 50,
+        "cost": 300,
+        "requiredTech": "Combined Arms",
+        "upgradesTo": "Helicopter Gunship",
+        "uniques": [
+            "[+100]% Strength <vs [Armored] units>",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Atomic Bomb",
+        "unitType": "Atomic Bomber",
+        "movement": 1,
+        "strength": 150,
+        "rangedStrength": 150,
+        "range": 10,
+        "cost": 600,
+        "requiredTech": "Nuclear Fission",
+        "requiredResource": "Uranium",
+        "promotions": [
+            "Evasion"
+        ],
+        "uniques": [
+            "Nuclear weapon of Strength [1]",
+            "Only available <if [Manhattan Project] is constructed>",
+            "Self-destructs when attacking",
+            "Blast radius [2]"
+        ],
+        "attackSound": "nuke"
+    },
+    {
+        "name": "Rocket Artillery",
+        "unitType": "Siege",
+        "movement": 2,
+        "strength": 45,
+        "rangedStrength": 60,
+        "range": 3,
+        "cost": 425,
+        "requiredTech": "Rocketry",
+        "requiredResource": "Aluminum",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "[-1] Sight",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "artillery"
+    },
+    {
+        "name": "Mobile SAM",
+        "unitType": "Gunpowder",
+        "movement": 3,
+        "interceptRange": 2,
+        "strength": 65,
+        "cost": 425,
+        "requiredTech": "Rocketry",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Air] units>",
+            "[+150]% Strength <vs [Helicopter] units>",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "missile"
+    },
+    {
+        "name": "Guided Missile",
+        "unitType": "Missile",
+        "movement": 1,
+        "strength": 60,
+        "rangedStrength": 60,
+        "range": 8,
+        "cost": 150,
+        "requiredTech": "Advanced Ballistics",
+        "uniques": [
+            "[-100]% maintenance costs"
+        ],
+        "attackSound": "missile"
+    },
+    {
+        "name": "Nuclear Missile",
+        "unitType": "Missile",
+        "movement": 1,
+        "strength": 300,
+        "rangedStrength": 300,
+        "range": 12,
+        "cost": 1000,
+        "requiredTech": "Advanced Ballistics",
+        "uniques": [
+            "Nuclear weapon of Strength [2]",
+            "Only available <if [Manhattan Project] is constructed>",
+            "Blast radius [2]",
+            "Consumes [2] [Uranium]"
+        ],
+        "attackSound": "nuke"
+    },
+    {
+        "name": "Helicopter Gunship",
+        "unitType": "Helicopter",
+        "movement": 6,
+        "strength": 60,
+        "cost": 425,
+        "requiredTech": "Computers",
+        "requiredResource": "Aluminum",
+        "uniques": [
+            "[+100]% Strength <vs [Armored] units>",
+            "No defensive terrain bonus",
+            "Can move after attacking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Unable to capture cities",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Nuclear Submarine",
+        "unitType": "Submarine",
+        "movement": 6,
+        "strength": 50,
+        "range": 3,
+        "rangedStrength": 85,
+        "cost": 425,
+        "requiredTech": "Telecommunications",
+        "uniques": [
+            "[+75]% Strength <when attacking>",
+            "Can only attack [Water] tiles",
+            "[+1] Sight",
+            "Can carry [2] [Missile] units",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "torpedo"
+    },
+    {
+        "name": "Mechanized Infantry",
+        "unitType": "Gunpowder",
+        "movement": 3,
+        "strength": 90,
+        "cost": 375,
+        "requiredTech": "Mobile Tactics",
+        "uniques": [
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Drone",
+        "unitType": "Ranged",
+        "range": 1,
+        "movement": 5,
+        "strength": 30,
+        "rangedStrength": 90,
+        "cost": 330,
+        "requiredTech": "Robotics",
+        "upgradesTo": "Mechanized Infantry",
+        "requiredResource": "Aluminum",
+		"uniques": ["Can move after attacking"],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Missile Cruiser",
+        "unitType": "Ranged Water",
+        "movement": 7,
+        "strength": 80,
+        "rangedStrength": 100,
+        "range": 3,
+        "interceptRange": 2,
+        "cost": 425,
+        "requiredTech": "Robotics",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "Can see invisible [Submarine] units",
+            "Can carry [3] [Missile] units",
+            "[+100]% Strength <vs [Submarine] units>",
+            "Never appears as a Barbarian unit"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "shipguns"
+    },
+    {
+        "name": "Modern Armor",
+        "unitType": "Armored",
+        "movement": 5,
+        "strength": 100,
+        "cost": 425,
+        "requiredTech": "Lasers",
+        "requiredResource": "Aluminum",
+        "upgradesTo": "Giant Death Robot",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Jet Fighter",
+        "unitType": "Fighter",
+        "movement": 1,
+        "strength": 75,
+        "rangedStrength": 75,
+        "range": 10,
+        "interceptRange": 10,
+        "cost": 425,
+        "requiredTech": "Lasers",
+        "requiredResource": "Aluminum",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Bomber] units>",
+            "[+150]% Strength <vs [Helicopter] units>"
+        ],
+        "attackSound": "jetgun"
+    },
+    {
+        "name": "Giant Death Robot",
+        "unitType": "Armored",
+        "movement": 5,
+        "strength": 150,
+        "cost": 425,
+        "requiredTech": "Nuclear Fusion",
+        "requiredResource": "Uranium",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "gdrAttack"
+    },
+    {
+        "name": "Stealth Bomber",
+        "unitType": "Bomber",
+        "movement": 2,
+        "strength": 85,
+        "rangedStrength": 85,
+        "range": 20,
+        "cost": 425,
+        "requiredTech": "Stealth",
+        "requiredResource": "Aluminum",
+        "uniques": [
+            "Damage taken from interception reduced by [100]%",
+            "Cannot be carried by [Carrier] units",
+            "[+4] Sight",
+            "Can see over obstacles"
+        ],
+        "attackSound": "bombing"
+    },
+    {
+        "name": "Great Artist",
+        "unitType": "Civilian",
+        "uniques": [
+            "Empire enters a [8]-turn Golden Age <by consuming this unit>",
+            "Can instantly construct a [Landmark] improvement <by consuming this unit>",
+            "Is part of Great Person group [Great Person]",
+            "Great Person - [Culture]",
+            "Unbuildable"
+        ],
+        "movement": 2
+    },
+	{
+		"name": "Great Admiral",
+		"unitType": "Civilian Water",
+		"uniques": [
+            "May Paradrop to [{your} {Coastal} {City center}] tiles up to [25] tiles away <in [City center] tiles>",
+            "[+15]% Strength bonus for [{Military} {Water}] units within [2] tiles",
+			"Can be earned through combat <for [Water] units>",
+            "Is part of Great Person group [Admiral]",
+            "Great Person - [War]", "Unbuildable", "Uncapturable"],
+		"movement": 5
+	},
+    {
+        "name": "Great Scientist",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can hurry technology research",
+            "Can instantly construct a [Academy] improvement <by consuming this unit>",
+            "Is part of Great Person group [Great Person]",
+            "Great Person - [Science]",
+            "Unbuildable"
+        ],
+        "movement": 2
+    },
+    {
+        "name": "Great Merchant",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+            "Can instantly construct a [Customs house] improvement <by consuming this unit>",
+            "Is part of Great Person group [Great Person]",
+            "Great Person - [Gold]",
+            "Unbuildable"
+        ],
+        "movement": 2
+    },
+    {
+        "name": "Great Engineer",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can speed up construction of a building",
+            "Can instantly construct a [Manufactory] improvement <by consuming this unit>",
+            "Is part of Great Person group [Great Person]",
+            "Great Person - [Production]",
+            "Unbuildable"
+        ],
+        "movement": 2
+    },
+    {
+        "name": "Great Prophet",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can instantly construct a [Holy site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+            "Removes other religions when spreading religion <in [non-[Lithuania]] tiles> <hidden from users>",
+            "May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
+            "Is part of Great Person group [Prophet]",
+            "May enter foreign tiles without open borders",
+            "[-1] Sight",
+            "Great Person - [Faith]",
+            "Unbuildable",
+            "Religious Unit",
+            "Only available <when religion is enabled>",
+            "Takes your religion over the one in their birth city",
+            "[-100]% Spread Religion Strength <in [Lithuania] tiles> <hidden from users>"
+        ],
+        "movement": 2,
+        "religiousStrength": 1000
+    },
+    {
+        "name": "Krivis",
+        "replaces": "Great Prophet",
+        "uniqueTo": "Lithuania",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can instantly construct a [Holy site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Great Person - [Faith]",
+            "Uncapturable",
+            "Unbuildable",
+            "Only available <when religion is enabled>"
+        ],
+        "movement": 4
+    },
+    {
+        "name": "Great General",
+        "unitType": "Civilian",
+        "uniques": [
+            "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles <in [Land] tiles>",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+            "Can be earned through combat",
+            "Is part of Great Person group [General]",
+            "Great Person - [War]",
+            "Unbuildable"
+        ],
+        "movement": 2
+    },
+    {
+        "name": "Khan",
+        "unitType": "Civilian",
+        "uniqueTo": "Mongolia",
+        "replaces": "Great General",
+        "uniques": [
+            "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles <in [Land] tiles>",
+            "All adjacent units heal [+15] HP when healing",
+            "[+15] HP when healing",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+            "Can be earned through combat",
+            "Is part of Great Person group [General]",
+            "Great Person - [War]",
+            "Unbuildable",
+            "Uncapturable"
+        ],
+        "movement": 5
+    },
+    {
+        "name": "Missionary",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed> <in [non-[Lithuania]] tiles>",
+            "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Unbuildable",
+            "Religious Unit",
+            "Only available <when religion is enabled>"
+        ],
+        "movement": 4,
+        "religiousStrength": 1000
+    },
+    {
+        "name": "Hospitaller Missionary",
+        "replaces": "Missionary",
+        "uniqueTo": "Papal States",
+        "unitType": "Civilian",
+        "movement": 4,
+		"strength": 8,
+        "uniques": [
+            "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed> <in [non-[Lithuania]] tiles>",
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+			"May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+			"Takes your religion over the one in their birth city",
+            "Unbuildable",
+            "Religious Unit",
+			"[-1] Sight",
+            "Only available <when religion is enabled>",
+			"[+5] Strength <after discovering [Chivalry]> <hidden from users>",
+			"[+10] Strength <after discovering [Military Science]> <hidden from users>",
+			"[+12] Strength <after discovering [Combustion]> <hidden from users>",
+			"Cannot attack <hidden from users>",
+			"Unable to pillage tiles <hidden from users>",
+			"Unable to capture cities <hidden from users>",
+			"Comment [Cannot capture cities, pillage tiles or attack units\nGains Military Strength upon researching [Chivalry], [Military Science] and [Combustion]]"
+        ],
+        "religiousStrength": 1000
+    },
+    {
+        "name": "Inquisitor",
+        "unitType": "Civilian",
+        "uniques": [
+            "Prevents spreading of religion to the city it is next to",
+            "Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>",
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "[+1] Sight",
+            "Only available <when religion is enabled>",
+            "Unbuildable",
+            "Religious Unit"
+        ],
+        "movement": 3
+    },
+    {
+        "name": "SS Booster",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 750,
+        "requiredTech": "Advanced Ballistics",
+        "uniques": ["Consumes [1] [Lithium]",
+			"Consumes [1] [Aluminum]",
+            "Spaceship part",
+            "Cannot be purchased",
+            "Only available <if [Apollo Program] is constructed>",
+            "Can be added to [The Spaceship] in the Capital",
+            "Limited to [3] per Civilization"
+        ]
+    },
+    {
+        "name": "SS Cockpit",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 750,
+        "requiredTech": "Satellites",
+        "uniques": ["Consumes [1] [Lithium]",
+			"Consumes [1] [Aluminum]",
+            "Spaceship part",
+            "Cannot be purchased",
+            "Only available <if [Apollo Program] is constructed>",
+            "Can be added to [The Spaceship] in the Capital",
+            "Limited to [1] per Civilization"
+        ]
+    },
+    {
+        "name": "SS Engine",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 750,
+        "requiredTech": "Particle Physics",
+        "uniques": ["Consumes [1] [Lithium]",
+			"Consumes [1] [Aluminum]",
+            "Spaceship part",
+            "Cannot be purchased",
+            "Only available <if [Apollo Program] is constructed>",
+            "Can be added to [The Spaceship] in the Capital",
+            "Limited to [1] per Civilization"
+        ]
+    },
+    {
+        "name": "SS Stasis Chamber",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 750,
+        "requiredTech": "Nanotechnology",
+        "uniques": ["Consumes [1] [Lithium]",
+			"Consumes [1] [Aluminum]",
+            "Spaceship part",
+            "Cannot be purchased",
+            "Only available <if [Apollo Program] is constructed>",
+            "Can be added to [The Spaceship] in the Capital",
+            "Limited to [1] per Civilization"
+        ]
+    }
+]
