@@ -198,7 +198,7 @@
                     "[-33]% Gold cost of upgrading <for [Military] units>",
                     "[+1 Happiness] from every [Walls]",
                     "[+1 Happiness] from every [Forge]",
-                    "[+1 Happiness] from every [Barrack]",
+                    "[+1 Happiness] from every [Barracks]",
                     "[+1 Happiness] from every [Military Base]"
                 ],
                 "requires": ["Military Caste"],
