@@ -19,8 +19,6 @@
         "[-25]% [Culture] [in puppeted cities]",
         "[100]% [Gold] [in all cities] <for [Human player] Civilizations> <hidden from users>",
         "[+15]% Production when constructing [Water] units [in this city] <before discovering [Electronics]> <within [2] tiles of a [{Friendly} {Lumber mill}]>",
-        "[+100]% Unhappiness from [Unemployed] [in all cities]",
-        "[+1 Food, +1 Gold] from every [Coast] <with [1] to [6] neighboring [Great Blue Hole] tiles>",
-        "[+1 Food, +1 Gold] from every [Ocean] <with [1] to [6] neighboring [Great Blue Hole] tiles>"
+        "[+100]% Unhappiness from [Unemployed] [in all cities]"
     ]
 }
