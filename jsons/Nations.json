@@ -10,7 +10,7 @@
 		"name": "Desert Civilization",
 		"leaderName": "Desert Peoples",
 		"adjective": ["Babylonian"],
-		"startBias": ["Desert"],
+		"startBias": ["Avoid [Tundra]","Avoid [Grassland]","Avoid [Plains]"],
 		"preferredVictoryType": "Scientific",
 
 		"startIntroPart1": "",
@@ -41,7 +41,7 @@
 		"name": "Grassland Civilization",
 		"leaderName": "Grassland Peoples",
 		"adjective": ["Greek"],
-		"startBias": ["Grassland"],
+		"startBias": ["Avoid [Tundra]","Avoid [Desert]","Avoid [Plains]"],
 		"preferredVictoryType":"Diplomatic",
 
 		"startIntroPart1": "",
@@ -73,7 +73,7 @@
 		"name": "Plains Civilization",
 		"leaderName": "Plains Peoples",
 		"adjective": ["Chinese"],
-		"startBias": ["Plains"],
+		"startBias": ["Avoid [Tundra]","Avoid [Grassland]","Avoid [Desert]"],
 		"preferredVictoryType": "Scientific",
 
         "startIntroPart1": "",
@@ -104,7 +104,7 @@
 		"name": "Tundra Civilization",
 		"leaderName": "Tundra Peoples",
 		"adjective": ["English"],
-		"startBias": ["Tundra"],
+		"startBias": ["Avoid [Desert]","Avoid [Grassland]","Avoid [Plains]"],
 		"preferredVictoryType": "Diplomatic",
 
         "startIntroPart1": "",
