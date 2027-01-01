@@ -4,7 +4,7 @@ size: 2048, 256
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-NationIcons/Almoravids
+NationIcons/Desert Civilization
   rotate: false
   xy: 4, 136
   size: 100, 100
@@ -60,7 +60,7 @@ NationIcons/Majapahit
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Norway
+NationIcons/Tundra Civilization
   rotate: false
   xy: 436, 136
   size: 100, 100
@@ -95,7 +95,7 @@ NationIcons/Tang
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Tibet
+NationIcons/Plains Civilization
   rotate: false
   xy: 652, 28
   size: 100, 100
