@@ -210,7 +210,7 @@
 		"cost": 125,
 		"culture": 3,
 		"isNationalWonder": true,
-		"uniques": ["Requires a [Barracks] in all cities", 
+		"uniques": ["Only available <if [Barracks] is constructed in all [non-[Puppeted]] cities>", 
       "All newly-trained [non-air] units [in this city] receive the [Morale] promotion",
 			"Cost increases by [30] per owned city"],
 		"requiredTech": "Warrior Code"
