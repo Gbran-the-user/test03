@@ -221,10 +221,15 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"uniques": [
 			"Great Improvement",
-			"Gives a defensive bonus of [100]%",
-			"Can be built just outside your borders",
-        	"Constructing it will take over the tiles around it and assign them to your closest city",
-			"Removes removable features when built",
+            "Gives a defensive bonus of [100]% <vs [non-[Siege]] units>",
+            "Adjacent enemy units ending their turn take [30] damage",
+            "Can be built just outside your borders",
+            "Gain control over [all] tiles in a [1]-tile radius",
+            "Cannot be built on [Mountain] tiles <hidden from users>",
+            "Removes removable features when built",
+            "Tile provides yield without assigned population",
+            "Will not be replaced by automated units",
+            "Pillaging this improvement yields approximately [+30 Gold]"
 		]
 	},
 
