@@ -274,30 +274,3 @@ TileSets/HexaRealm/Tiles/ShrubForest
   orig: 70, 58
   offset: 0, 0
   index: -1
-
-Road.png
-size: 120, 11
-format: RGBA8888
-filter: MipMapLinearLinear, MipMapLinearLinear
-repeat: none
-TileSets/FantasyHex/Road
-  rotate: false
-  xy: 0, 0
-  size: 120, 11
-  orig: 120, 11
-  offset: 0, 0
-  index: -1
-
-Railroad.png
-size: 128, 36
-format: RGBA8888
-filter: MipMapLinearLinear, MipMapLinearLinear
-repeat: none
-TileSets/FantasyHex/Railroad
-  rotate: false
-  xy: 0, 0
-  size: 128, 36
-  orig: 128, 36
-  offset: 0, 0
-  index: -1
-  
