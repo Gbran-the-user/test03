@@ -254,7 +254,7 @@ size: 74, 64
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-NationIcons/Plains Civilization
+TileSets/HexaRealm/Tiles/Shrubland
   rotate: false
   xy: 0, 0
   size: 68, 60
