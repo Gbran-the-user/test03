@@ -250,7 +250,7 @@ NationIcons/Plains Civilization
   index: -1
 
 Shrubland.png
-size: 74, 64
+size: 60, 60
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
