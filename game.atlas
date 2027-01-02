@@ -250,15 +250,15 @@ NationIcons/Plains Civilization
   index: -1
 
 Shrubland.png
-size: 74, 64
+size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 TileSets/HexaRealm/Tiles/Shrubland
   rotate: false
   xy: 0, 0
-  size: 74, 64
-  orig: 70, 58
+  size: 64, 56
+  orig: 64, 56
   offset: 0, 0
   index: -1
 
