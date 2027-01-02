@@ -235,3 +235,16 @@ TileSets/HexaRealm/Tiles/Zhangye Danxia
   orig: 68, 62
   offset: 0, 0
   index: -1
+
+Plains_Civilization.png
+size: 98, 100
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+NationIcons/Plains Civilization
+  rotate: false
+  xy: 98, 100
+  size: 100, 100
+  orig: -100, -100
+  offset: 0, 0
+  index: -1
