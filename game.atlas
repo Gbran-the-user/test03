@@ -280,7 +280,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-Bottom
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-Bottom
   rotate: false
   xy: 0, 0
   size: 64, 56
@@ -293,7 +293,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-BottomRight
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-BottomRight
   rotate: false
   xy: 0, 0
   size: 64, 56
@@ -306,7 +306,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-BottomLeft
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-BottomLeft
   rotate: false
   xy: 0, 0
   size: 64, 56
@@ -319,7 +319,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-Top
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-Top
   rotate: false
   xy: 0, 0
   size: 64, 56
@@ -332,7 +332,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-TopRight
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-TopRight
   rotate: false
   xy: 0, 0
   size: 64, 56
@@ -345,7 +345,7 @@ size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-TopLeft
+TileSets/HexaRealm/Edges/Beach-Shrubland-Water-TopLeft
   rotate: false
   xy: 0, 0
   size: 64, 56
