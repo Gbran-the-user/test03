@@ -283,8 +283,8 @@ repeat: none
 TileSets/FantasyHex/Road
   rotate: false
   xy: 0, 0
-  size: 60, 32
-  orig: 60, 32
+  size: 120, 11
+  orig: 120, 11
   offset: 0, 0
   index: -1
 
@@ -296,8 +296,8 @@ repeat: none
 TileSets/FantasyHex/Railroad
   rotate: false
   xy: 0, 0
-  size: 64, 36
-  orig: 64, 36
+  size: 128, 36
+  orig: 128, 36
   offset: 0, 0
   index: -1
   
