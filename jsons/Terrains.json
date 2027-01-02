@@ -46,7 +46,7 @@
             "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."]
     },
 	{
-		"name": "Shurbland",
+		"name": "Shrubland",
 		"type": "Land",
 		"food": 2,
 		"movementCost": 1,
