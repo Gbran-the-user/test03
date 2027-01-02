@@ -261,9 +261,15 @@ TileSets/HexaRealm/Tiles/Shrubland
   orig: 70, 58
   offset: 0, 0
   index: -1
+
+Shrubland+Forest.png
+size: 74, 64
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
 TileSets/HexaRealm/Tiles/Shrubland+Forest
   rotate: false
-  xy: 0, 64
+  xy: 0, 0
   size: 74, 64
   orig: 70, 58
   offset: 0, 0
