@@ -353,7 +353,7 @@ TileSets/HexaRealm/Edges/Beach-Water-Shrubland-TopLeft
   offset: 0, 0
   index: -1
 
-  Beach-Coast-Shrubland-Bottom.png
+Beach-Shrubland-Coast-Bottom.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
@@ -366,7 +366,7 @@ TileSets/HexaRealm/Edges/Beach-Shrubland-Coast-Bottom
   offset: 0, 0
   index: -1
 
-Beach-Coast-Shrubland-BottomRight.png
+Beach-Shrubland-Coast-BottomRight.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
@@ -379,7 +379,7 @@ TileSets/HexaRealm/Edges/Beach-Shrubland-Coast-BottomRight
   offset: 0, 0
   index: -1
 
-Beach-Coast-Shrubland-BottomLeft.png
+Beach-Shrubland-Coast-BottomLeft.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
@@ -392,7 +392,7 @@ TileSets/HexaRealm/Edges/Beach-Shrubland-Coast-BottomLeft
   offset: 0, 0
   index: -1
 
-Beach-Coast-Shrubland-Top.png
+Beach-Shrubland-Coast-Top.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
@@ -405,7 +405,7 @@ TileSets/HexaRealm/Edges/Beach-Shrubland-Coast-Top
   offset: 0, 0
   index: -1
 
-Beach-Coast-Shrubland-TopRight.png
+Beach-Shrubland-Coast-TopRight.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
@@ -418,7 +418,7 @@ TileSets/HexaRealm/Edges/Beach-Shrubland-Coast-TopRight
   offset: 0, 0
   index: -1
 
-Beach-Coast-Shrubland-TopLeft.png
+Beach-Shrubland-Coast-TopLeft.png
 size: 64, 56
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
