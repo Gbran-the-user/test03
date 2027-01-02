@@ -263,7 +263,7 @@ TileSets/HexaRealm/Tiles/Shrubland
   index: -1
 TileSets/HexaRealm/Tiles/Shrubland+Forest
   rotate: false
-  xy: 74, 64
+  xy: 0, 64
   size: 74, 64
   orig: 70, 58
   offset: 0, 0
