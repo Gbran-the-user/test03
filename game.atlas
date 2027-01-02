@@ -274,3 +274,81 @@ TileSets/HexaRealm/Tiles/ShrubForest
   orig: 70, 58
   offset: 0, 0
   index: -1
+
+Beach-Coast-Shrubland-Bottom.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-Bottom
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+
+Beach-Coast-Shrubland-BottomRight.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-BottomRight
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+
+Beach-Coast-Shrubland-BottomLeft.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-BottomLeft
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+
+Beach-Coast-Shrubland-Top.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-Top
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+
+Beach-Coast-Shrubland-TopRight.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-TopRight
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+
+Beach-Coast-Shrubland-TopLeft.png
+size: 64, 56
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaRealm/Tiles/Beach-Coast-Shrubland-TopLeft
+  rotate: false
+  xy: 0, 0
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
