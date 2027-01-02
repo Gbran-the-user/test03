@@ -2,5 +2,6 @@
   "ruleVariants": {
     "Shrubland+Forest": ["Shrubland","ShrubForest"],
     "Shrubland+Hill+Forest": ["Shrubland","Hill","ShrubForest"]
+    "Shrubland+Flood Plains": ["Shrubland","Flood Plains"]
   }
 }
